@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1a0007/krp/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 周易正義序考證周易正義卷第一臣良裘按此孔頴逹所著正義十四卷之首卷也通論易義不在經疏𫝊疏之列故館閣書目不數之謂止十三卷併此則為十四非書有缺也周易正義序考證
+  hash: sha256:631cff612f0ed66a879f7d410e2cc973b3985aa53f4b386bf1df81dc95595ff1
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1a0007_WYG_011-1a, image: WYG0007/WYG0007-0309c.png}
+metadata:
+  title: 周易註疏
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 21:53:25.626801'
+  juan_title: 周易正義序考證
+  source:
+    repository: kanripo
+    path: KR1a0007/KR1a0007_011.txt
+hash: sha256:3743c5fc4fa26f59543af5b983a5d7ff190340acf28a58001accdb0e606c1c8f

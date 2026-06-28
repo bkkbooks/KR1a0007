@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1a0007/krp/v1/juan/39
+seq: 39
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 總目周易略例音義此是輔嗣所作既釋經文故相承講之今亦隨世音焉或有題為第十者後人輒加之耳明彖明爻通變明卦適變通爻音義本又作明卦通變適爻又一本直云適變通爻明象辨位略例下音義舊本如此本或無下字卦略音義凡十一卦
+  hash: sha256:cc3e764b9b018a67a5d2ae5f18e14168d7fe7c2407b3f6cbf7b4aa1cbe9e161c
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1a0007_WYG_039-1a, image: WYG0007/WYG0007-0585c.png}
+metadata:
+  title: 周易註疏
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 21:53:25.626801'
+  juan_title: 周易略例總目
+  source:
+    repository: kanripo
+    path: KR1a0007/KR1a0007_039.txt
+hash: sha256:a6851586d544b605744accea0a0699e4e4b3423be92d8ab62ea9848a1ae94498
